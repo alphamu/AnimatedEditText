@@ -1,5 +1,7 @@
 # AnimatedEditText for Android
 
+[![Maven Central](https://img.shields.io/maven-central/v/com.alimuzaffar.lib/animated-edit-text?label=Maven%20Central)](https://central.sonatype.com/artifact/com.alimuzaffar.lib/animated-edit-text)
+
 Text fields that animate the text as you type, paste and clear, for Jetpack Compose and for XML
 layouts.
 
@@ -13,13 +15,15 @@ layouts.
 
 ## Setup
 
+Add the one that fits your app:
+
 ```kotlin
 dependencies {
-    // Jetpack Compose
-    implementation("com.alimuzaffar.lib:animated-edit-text-compose:3.0.0")
+    // For Jetpack Compose
+    implementation("com.alimuzaffar.lib:animated-edit-text-compose:3.0.1")
 
-    // XML layouts
-    implementation("com.alimuzaffar.lib:animated-edit-text:3.0.0")
+    // Or for XML layouts
+    implementation("com.alimuzaffar.lib:animated-edit-text:3.0.1")
 }
 ```
 
@@ -32,6 +36,9 @@ the newest version that anything in the app asks for.
 `AnimatedTextField` takes the same parameters as `BasicTextField`:
 
 ```kotlin
+import com.alimuzaffar.lib.widgets.compose.AnimatedTextField
+import com.alimuzaffar.lib.widgets.core.TextAnimation
+
 val state = rememberTextFieldState()
 
 AnimatedTextField(
