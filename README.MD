@@ -3,7 +3,7 @@
 Text fields that animate the text as you type, paste and clear, for Jetpack Compose and for XML
 layouts.
 
-![pop in animation](https://i.giphy.com/x1AsZJypT6rmw.gif)
+![Typing with the pop in and bottom up animations](docs/demo.gif)
 
 - Five settings: pop in, bottom up, right to left, middle up, or none.
 - Copy, paste, selection, autofill and the keyboard work as in any other text field, because the
